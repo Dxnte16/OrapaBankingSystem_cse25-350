@@ -1,0 +1,25 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ORAPA BANK (run the app)",
+            "request": "launch",
+            "mainClass": "bank.Main",
+            "vmArgs": "--module-path \"C:/Users/abc/Downloads/javafx-sdk-21.0.13.1/lib\" --add-modules javafx.controls"
+        },
+        {
+            "type": "java",
+            "name": "Integration Test",
+            "request": "launch",
+            "mainClass": "bank.IntegrationTest"
+        },
+        {
+            "type": "java",
+            "name": "JavaFX Test",
+            "request": "launch",
+            "mainClass": "bank.JavaFXTest",
+            "vmArgs": "--module-path \"C:/Users/abc/Downloads/javafx-sdk-21.0.13.1/lib\" --add-modules javafx.controls"
+        }
+    ]
+}
