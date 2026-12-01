@@ -1,95 +1,115 @@
-/* ORAPA BANK colours and look. Change the colours in the first block only. */
+
+/* ORAPA BANK - Simple JavaFX styling */
+
 .root {
-    -bank-orange: #F57C00;
-    -bank-dark-orange: #E65100;
-    -bank-light-orange: #FFE0B2;
-    -bank-stripe: #FFF3E0;
-    -bank-background: #FFFFFF;
-    -bank-text: #3E2723;
-    -bank-muted: #8D6E63;
-    -bank-line: #D7CCC8;
-    -bank-error: #C62828;
-    -bank-success: #2E7D32;
-
-    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-family: Arial;
     -fx-font-size: 14px;
-    -fx-accent: -bank-orange;
-    -fx-focus-color: -bank-orange;
-    -fx-faint-focus-color: transparent;
-    -fx-selection-bar: -bank-light-orange;
-    -fx-selection-bar-non-focused: -bank-light-orange;
+    -fx-text-fill: #212121;
 }
 
-/* ---------- pages ---------- */
-.page { -fx-background-color: -bank-background; }
-.scroll-pane { -fx-background-color: transparent; -fx-padding: 0; }
-.scroll-pane > .viewport { -fx-background-color: -bank-background; }
+/* Main background */
+.page {
+    -fx-background-color: white;
+}
 
-/* ---------- sidebar layout (customer screens) ---------- */
-.sidebar { -fx-background-color: -bank-orange; -fx-padding: 20 0 20 0; }
-.sidebar-brand { -fx-text-fill: white; -fx-font-size: 20px; -fx-font-weight: bold; -fx-padding: 0 16 20 16; }
+.content {
+    -fx-background-color: white;
+}
+
+/* Sidebar */
+.sidebar {
+    -fx-background-color: #F57C00;
+    -fx-padding: 10;
+}
+
+.sidebar-brand {
+    -fx-text-fill: #212121;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-padding: 10;
+}
+
+/* Sidebar buttons */
 .button.nav {
-    -fx-background-color: transparent; -fx-background-insets: 0; -fx-background-radius: 0;
-    -fx-text-fill: white; -fx-alignment: CENTER-LEFT; -fx-padding: 11 16;
-}
-.button.nav:hover { -fx-background-color: -bank-dark-orange; }
-.button.nav.active { -fx-background-color: -bank-dark-orange; -fx-font-weight: bold; }
-.content { -fx-background-color: -bank-background; }
-
-/* ---------- text ---------- */
-.label { -fx-text-fill: -bank-text; }
-.check-box { -fx-text-fill: -bank-text; }
-.brand { -fx-font-size: 34px; -fx-font-weight: bold; -fx-text-fill: -bank-orange; -fx-alignment: CENTER; -fx-padding: 0 0 8 0; }
-.title { -fx-font-size: 20px; -fx-font-weight: bold; }
-.page .title { -fx-alignment: CENTER; }
-.field-label { -fx-font-size: 12px; -fx-text-fill: -bank-muted; -fx-padding: 6 0 0 0; }
-.hint { -fx-text-fill: -bank-muted; }
-.total { -fx-font-size: 16px; -fx-font-weight: bold; }
-.error { -fx-text-fill: -bank-error; -fx-font-weight: bold; }
-.success { -fx-text-fill: -bank-success; -fx-font-weight: bold; }
-
-/* ---------- underlined fields ---------- */
-.underline, .underline:focused {
     -fx-background-color: transparent;
-    -fx-background-radius: 0;
-    -fx-background-insets: 0;
-    -fx-border-color: transparent transparent -bank-line transparent;
-    -fx-border-width: 0 0 2 0;
-    -fx-padding: 6 2 4 2;
-    -fx-text-fill: -bank-text;
-    -fx-prompt-text-fill: -bank-muted;
+    -fx-text-fill: #212121;
+    -fx-alignment: CENTER-LEFT;
+    -fx-padding: 10;
 }
-.underline:focused { -fx-border-color: transparent transparent -bank-orange transparent; }
-.combo-box.underline .arrow-button { -fx-background-color: transparent; }
-.combo-box.underline .list-cell { -fx-background-color: transparent; -fx-padding: 0 2; -fx-text-fill: -bank-text; }
 
-/* ---------- buttons (flat, square corners) ---------- */
+.button.nav.active {
+    -fx-background-color: #E65100;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+/* Headings */
+.title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #212121;
+}
+
+.brand {
+    -fx-text-fill: #F57C00;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+/* Balance */
+.total {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #212121;
+}
+
+/* Buttons */
 .button.primary {
-    -fx-background-color: -bank-orange; -fx-background-insets: 0; -fx-background-radius: 0;
-    -fx-text-fill: white; -fx-font-weight: bold; -fx-padding: 9 22;
+    -fx-background-color: #F57C00;
+    -fx-text-fill: #212121;
+    -fx-padding: 10 18;
+    -fx-background-radius: 4;
 }
-.button.primary:hover { -fx-background-color: -bank-dark-orange; }
-.button.secondary {
-    -fx-background-color: transparent; -fx-background-insets: 0; -fx-background-radius: 0;
-    -fx-border-color: -bank-orange; -fx-border-width: 2; -fx-border-radius: 0;
-    -fx-text-fill: -bank-orange; -fx-font-weight: bold; -fx-padding: 7 20;
-}
-.button.secondary:hover { -fx-background-color: -bank-light-orange; }
 
-/* ---------- striped tables ---------- */
+.button.secondary {
+    -fx-background-color: white;
+    -fx-text-fill: #212121;
+    -fx-border-color: #F57C00;
+    -fx-border-radius: 4;
+    -fx-padding: 10 18;
+}
+
+/* Input fields */
+.text-field,
+.password-field {
+    -fx-background-color: white;
+    -fx-text-fill: #212121;
+    -fx-border-color: #CCCCCC;
+    -fx-border-radius: 4;
+    -fx-padding: 9;
+}
+
+/* Tables */
 .table-view {
-    -fx-background-color: -bank-background; -fx-background-insets: 0; -fx-padding: 0;
-    -fx-border-color: -bank-line; -fx-border-width: 1;
+    -fx-background-color: white;
+    -fx-border-color: #FFE0B2;
 }
-.table-view .column-header-background { -fx-background-color: -bank-light-orange; }
-.table-view .column-header, .table-view .filler {
-    -fx-background-color: -bank-light-orange; -fx-size: 34; -fx-border-color: transparent;
+
+.table-view .column-header-background {
+    -fx-background-color: #FFE0B2;
 }
-.table-view .column-header .label { -fx-text-fill: -bank-text; -fx-font-weight: bold; -fx-alignment: CENTER-LEFT; }
-.table-view .table-row-cell { -fx-background-color: -bank-background; -fx-table-cell-border-color: transparent; }
-.table-view .table-row-cell:odd { -fx-background-color: -bank-stripe; }
-.table-view .table-row-cell:filled:selected { -fx-background-color: #FFCC80; }
-.table-view .table-cell { -fx-text-fill: -bank-text; -fx-padding: 8 10; -fx-border-color: transparent; -fx-alignment: CENTER-LEFT; }
-.table-view .table-cell.right { -fx-alignment: CENTER-RIGHT; }
-.table-view .table-row-cell:filled:selected .table-cell { -fx-text-fill: -bank-text; }
-.table-view .placeholder .label { -fx-text-fill: -bank-muted; }
+
+.table-view .column-header .label {
+    -fx-text-fill: #212121;
+    -fx-font-weight: bold;
+}
+
+.table-view .table-cell {
+    -fx-text-fill: #212121;
+    -fx-padding: 8;
+}
+
+/* Messages */
+.label {
+    -fx-text-fill: #212121;
+}

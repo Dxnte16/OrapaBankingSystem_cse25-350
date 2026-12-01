@@ -1,6 +1,7 @@
 package bank.view;
 
 import bank.controller.AccountController;
+import bank.controller.AdminController;
 import bank.controller.CustomerController;
 import bank.controller.LoginController;
 import bank.controller.TransactionController;
@@ -14,6 +15,7 @@ import java.io.File;
 /** Decides which screen is shown. Views only talk to controllers, never to the model or database. */
 public class Navigator {
     private final Scene scene;
+    private final AdminController adminController = new AdminController();
     private final LoginController loginController;
     private final CustomerController customerController;
     private final AccountController accountController;
@@ -50,6 +52,14 @@ public class Navigator {
 
     public void showLogin() {
         show(new LoginView(loginController, this).getRoot());
+    }
+
+    public void showAdminLogin() {
+        show(new AdminLoginView(adminController, this).getRoot());
+    }
+
+    public void showAdminDashboard() {
+        show(new AdminDashboardView(adminController, this).getRoot());
     }
 
     public void showRegister() {
