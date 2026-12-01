@@ -10,6 +10,13 @@
         },
         {
             "type": "java",
+            "name": "ORAPA BANK (Codespaces)",
+            "request": "launch",
+            "mainClass": "bank.Main",
+            "vmArgs": "--module-path lib/javafx-linux --add-modules javafx.controls -Dprism.order=sw"
+        },
+        {
+            "type": "java",
             "name": "Integration Test",
             "request": "launch",
             "mainClass": "bank.IntegrationTest"

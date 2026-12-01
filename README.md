@@ -35,3 +35,9 @@ lib/                 put the H2 jar here
 ## New passwords / fresh database
 The passwords are saved in the database the first time the app starts. If you already have a `data` folder,
 close the app and delete the `data` folder once. The next start creates the database again with the new passwords.
+
+## Run in GitHub Codespaces
+1. On the repository page click Code -> Codespaces -> Create codespace on main (the first start installs JavaFX, wait for it to finish).
+2. Integration test (no window needed): in the terminal run `bash run-tests.sh`.
+3. The app: run `bash run-app.sh`, then open the Ports tab, click the globe next to port 6080 (Desktop) and
+   log in with the password `vscode`. The ORAPA BANK window appears on that desktop.

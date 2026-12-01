@@ -2,6 +2,7 @@
   "java.project.sourcePaths": ["src/main/java", "src/test/java"],
   "java.project.referencedLibraries": [
     "lib/*.jar",
+    "lib/javafx-linux/*.jar",
     "C:/Users/abc/Downloads/javafx-sdk-21.0.13.1/lib/*.jar"
   ]
 }
