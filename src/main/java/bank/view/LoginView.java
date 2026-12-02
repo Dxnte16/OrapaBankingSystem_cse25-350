@@ -54,7 +54,6 @@ public class LoginView {
         root = Ui.centred(
                 380,
                 Ui.brand(),
-                Ui.title("Welcome back"),
                 Ui.label("Username"),
                 username,
                 Ui.label("Password"),

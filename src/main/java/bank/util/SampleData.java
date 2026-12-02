@@ -7,8 +7,7 @@ import bank.dao.CustomerDAO;
 import bank.model.Account;
 import bank.model.Customer;
 
-/** Fills an empty database with 10 sample customers (for the presentation).
- *  Passwords: 001 for the first customer, 002 for the second ... 010 for the tenth. */
+
 public class SampleData {
     private SampleData() { }
 

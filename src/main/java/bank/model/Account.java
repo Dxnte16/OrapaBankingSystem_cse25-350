@@ -31,7 +31,6 @@ public abstract class Account {
         transactions.add(new Transaction("DEPOSIT", amount, reference));
     }
 
-    // Abstraction: each account type decides its own withdrawal rule
     public abstract boolean withdraw(double amount);
 
     public abstract String getAccountType();
